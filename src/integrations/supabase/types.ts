@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -24,6 +24,7 @@ export type Database = {
           spent: number
           state: string | null
         }
+        ComputedFields: never
         Insert: {
           allocated: number
           created_at?: string
@@ -71,6 +72,7 @@ export type Database = {
           status: Database["public"]["Enums"]["expense_status"]
           title: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           category: string
@@ -144,6 +146,7 @@ export type Database = {
           target_beneficiaries: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           age_max?: number | null
           age_min?: number | null
@@ -209,6 +212,7 @@ export type Database = {
           mobile_number: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           age?: number | null
           created_at?: string
@@ -252,6 +256,7 @@ export type Database = {
           total_budget: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           announcement_date?: string | null
           category: Database["public"]["Enums"]["scheme_category"]
@@ -320,6 +325,7 @@ export type Database = {
           status: Database["public"]["Enums"]["scheme_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           age_max?: number | null
           age_min?: number | null
